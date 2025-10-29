@@ -1,0 +1,7 @@
+{
+  "name": "Pencari Transportasi Jabodetabek",
+  "description": "Temukan stasiun KRL Commuter Line, LRT, MRT, dan halte Busway di area Jabodetabek dengan bantuan AI Gemini. Cukup ketik apa yang Anda cari, dan kami akan menampilkan lokasinya.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
